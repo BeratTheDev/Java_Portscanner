@@ -18,16 +18,6 @@ A simple TCP port scanner built with Java and Swing. This project is part of my 
 - ExecutorService
 - Multithreading
 
-## Project Status
-
-Currently under development.
-
-Planned improvements:
-- Better error handling
-- Improved GUI design
-- Scan progress indicator
-- Configurable port ranges
-- Improved result organization
 
 ## Disclaimer
 
